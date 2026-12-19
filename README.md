@@ -1,16 +1,93 @@
-## Hi there 👋
+# Hi there 👋 I'm Aadi Kesava Bommi
 
-<!--
-**aadikesavabommi/aadikesavabommi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Test Engineer | Network Engineer | Automation Enthusiast  
+📍 Bengaluru, India  
+🎓 CCNA Certified | Cisco AI Tech Practitioner  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I am a technology professional with hands-on experience at Cisco in software testing, Python automation, network validation, and troubleshooting.
+
+Experienced in developing reusable automation frameworks, validating software functionality, analyzing test failures, and working with Cisco networking technologies.
+
+Passionate about software quality, network automation, continuous integration, and building reliable technical solutions.
+
+---
+
+## 🛠️ Technologies & Tools
+
+- **Programming:** Python, SQL, Object-Oriented Programming (OOP)
+- **Software Testing:** Pytest, Functional Testing, Regression Testing, REST API Testing
+- **Test Automation:** Requests, Data-Driven Testing, JSON Schema Validation
+- **Networking:** TCP/IP, Routing & Switching, VLAN, OSPF, LAN, WAN, Cisco IOS
+- **Network Automation:** pyATS, Genie, YAML
+- **CI/CD & DevOps:** Jenkins, GitHub Actions
+- **Operating Systems:** Linux, Windows
+- **Version Control:** Git, GitHub
+- **Development Tools:** VS Code, GitHub Copilot
+- **Data Formats:** JSON, YAML
+
+---
+
+## 💼 Professional Experience
+
+### Cisco Systems — Technical Trainee (Software Engineer)
+
+- Developed Python-based automation scripts for software testing and network validation.
+- Worked with pyATS and Genie for automated network testing.
+- Analyzed test failures, logs, and software behavior to troubleshoot technical issues.
+- Gained hands-on experience in Cisco networking technologies and automation.
+- Worked with cross-functional teams to support software quality and feature validation.
+
+---
+
+## 🚀 Featured Projects
+
+### [REST API Test Automation Framework](https://github.com/aadikesavabommi/python-api-test-automation)
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Pytest](https://img.shields.io/badge/Framework-Pytest-green)
+![REST API](https://img.shields.io/badge/Testing-REST_API-orange)
+![CI](https://github.com/aadikesavabommi/python-api-test-automation/actions/workflows/api-tests.yml/badge.svg)
+
+A modular and reusable REST API test automation framework developed using Python, Pytest, and Requests.
+
+- Implemented 15 automated API test cases.
+- Validated CRUD operations and HTTP status codes.
+- Implemented positive, negative, and data-driven testing.
+- Developed reusable API clients and Pytest fixtures.
+- Integrated JSON schema validation.
+- Implemented logging and automated HTML reporting.
+- Integrated GitHub Actions for continuous integration.
+- Achieved a 100% pass rate in verified local and cloud test executions.
+
+**Tech Stack:** Python, Pytest, Requests, JSON, Linux, Git, GitHub Actions
+
+---
+
+## 🏅 Certifications
+
+- Cisco Certified Network Associate (CCNA)
+- Cisco AI Tech Practitioner
+
+---
+
+## 🎯 Career Interests
+
+- Software Development Engineer in Test (SDET)
+- Software Test Engineer
+- Network Engineer
+- Network Automation Engineer
+- Python Automation Engineer
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/aadikesavabommi)
+
+---
+
+*Passionate about Networking, Software Testing, Automation, and Continuous Learning.*
