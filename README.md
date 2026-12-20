@@ -44,6 +44,30 @@ Passionate about software quality, network automation, continuous integration, a
 ---
 
 ## 🚀 Featured Projects
+### [E-Commerce Web UI Test Automation Framework](https://github.com/aadikesavabommi/playwright-ui-test-automation)
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Framework](https://img.shields.io/badge/Framework-Pytest-green)
+![Testing](https://img.shields.io/badge/Testing-Playwright-orange)
+[![CI/CD](https://github.com/aadikesavabommi/playwright-ui-test-automation/actions/workflows/ui-tests.yml/badge.svg)](https://github.com/aadikesavabommi/playwright-ui-test-automation/actions/workflows/ui-tests.yml)
+
+A modular and reusable e-commerce web UI test automation framework developed using Python, Playwright, and Pytest.
+
+- Implemented 71 automated UI test cases across 5 functional modules.
+- Designed a reusable Page Object Model (POM) architecture.
+- Implemented positive, negative, and data-driven testing.
+- Automated login, inventory, shopping cart, and checkout validation.
+- Developed end-to-end customer purchase journey testing.
+- Implemented smoke and regression test suites.
+- Achieved 213 successful cross-browser test executions across Chromium, Firefox, and WebKit.
+- Resolved cross-browser synchronization issues using condition-based assertions.
+- Implemented logging, automated HTML reporting, failure screenshots, and trace capture.
+- Integrated GitHub Actions with parallel browser execution and automated artifact collection.
+- Achieved a 100% local regression pass rate and successful CI/CD execution across all three browsers.
+
+**Tech Stack:** Python, Playwright, Pytest, POM, JSON, Linux, Git, GitHub Actions
+
+---
 
 ### [REST API Test Automation Framework](https://github.com/aadikesavabommi/python-api-test-automation)
 
@@ -64,6 +88,7 @@ A modular and reusable REST API test automation framework developed using Python
 - Achieved a 100% pass rate in verified local and cloud test executions.
 
 **Tech Stack:** Python, Pytest, Requests, JSON, Linux, Git, GitHub Actions
+
 
 ---
 
