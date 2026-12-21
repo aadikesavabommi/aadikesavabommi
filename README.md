@@ -44,6 +44,20 @@ Passionate about software quality, network automation, continuous integration, a
 ---
 
 ## 🚀 Featured Projects
+### 🌐 Automated Network Testing and Configuration Validation Framework
+
+**Tech Stack:** Python | Cisco pyATS | Genie | Pytest | YAML | Linux | Cisco IOS XE | GitHub Actions
+
+- Developed a modular network test automation framework with 522 automated test cases.
+- Implemented interface, VLAN, trunk, routing, OSPF, topology and reachability validation using offline Cisco IOS XE CLI samples.
+- Automated pre-check and post-check snapshot comparison to detect unexpected network changes.
+- Implemented 52 smoke tests, regression testing, centralized logging and HTML reporting.
+- Integrated GitHub Actions CI/CD for automated test execution and artifact generation.
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-View_Project-181717?logo=github)](https://github.com/aadikesavabommi/network-test-automation-framework)
+[![CI/CD](https://github.com/aadikesavabommi/network-test-automation-framework/actions/workflows/network-tests.yml/badge.svg)](https://github.com/aadikesavabommi/network-test-automation-framework/actions)
+
+---
 ### [E-Commerce Web UI Test Automation Framework](https://github.com/aadikesavabommi/playwright-ui-test-automation)
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
